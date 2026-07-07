@@ -1,0 +1,254 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ff9966,#ff5e62,#6a82fb);
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+/* ---------------- LOGIN / REGISTER ---------------- */
+
+.glass-card{
+    width:100%;
+    max-width:420px;
+    margin:60px auto;
+    padding:35px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,.25);
+    color:#fff;
+}
+
+.glass-card h1,
+.glass-card h2{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.form-group{
+    margin-bottom:18px;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:8px;
+}
+
+.form-group input{
+    width:100%;
+    padding:12px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    background:rgba(255,255,255,.2);
+    color:#fff;
+}
+
+.form-group input::placeholder{
+    color:#eee;
+}
+
+.btn-primary{
+    width:100%;
+    padding:13px;
+    border:none;
+    border-radius:10px;
+    background:#fff;
+    color:#ff5e62;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.btn-primary:hover{
+    background:#f5f5f5;
+}
+
+.link-text{
+    text-align:center;
+    margin-top:15px;
+}
+
+.link-text a{
+    color:#fff;
+}
+
+.alert-error{
+    background:#ff4d4d;
+    color:#fff;
+    padding:10px;
+    border-radius:8px;
+    margin-bottom:15px;
+}
+
+.alert-success{
+    background:#00b894;
+    color:#fff;
+    padding:10px;
+    border-radius:8px;
+    margin-bottom:15px;
+}
+
+/* ---------------- PAGE ---------------- */
+
+.page-wrapper{
+    width:100%;
+    max-width:1500px;
+    margin:auto;
+    padding:30px;
+}
+
+.page-wrapper h1{
+    text-align:center;
+    color:#fff;
+    font-size:42px;
+    margin-bottom:25px;
+}
+
+/* ---------------- SEARCH ---------------- */
+
+.hero-search{
+    width:100%;
+    max-width:700px;
+    margin:0 auto 40px auto;
+}
+
+.hero-search input{
+    width:100%;
+    padding:15px 20px;
+    border-radius:30px;
+    border:none;
+    outline:none;
+    background:rgba(255,255,255,.2);
+    color:white;
+}
+
+.hero-search input::placeholder{
+    color:#eee;
+}
+
+/* ---------------- GRID ---------------- */
+
+.grid-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+/* ---------------- CARD ---------------- */
+
+.item-card{
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(10px);
+    border-radius:18px;
+    border:1px solid rgba(255,255,255,.25);
+    padding:18px;
+    transition:.3s;
+}
+
+.item-card:hover{
+    transform:translateY(-6px);
+}
+
+.item-card a{
+    text-decoration:none;
+    color:white;
+}
+
+.item-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    display:block;
+    margin-bottom:15px;
+}
+
+.cuisine-tag{
+    display:inline-block;
+    background:rgba(255,255,255,.25);
+    padding:5px 12px;
+    border-radius:20px;
+    font-size:12px;
+    margin-bottom:10px;
+}
+
+.item-card h3{
+    margin-bottom:8px;
+    font-size:30px;
+}
+
+.item-card p{
+    font-size:15px;
+    color:#f0f0f0;
+}
+
+.price-tag{
+    font-weight:bold;
+}
+
+.menu-header-row,
+.menu-item-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.cart-link{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.add-cart-btn{
+    margin-top:10px;
+    padding:10px 16px;
+    border:none;
+    border-radius:8px;
+    background:#ff6b35;
+    color:white;
+    cursor:pointer;
+}
+
+.add-cart-btn:hover{
+    background:#e85a2a;
+}
+
+/* ---------------- MOBILE ---------------- */
+
+@media(max-width:992px){
+
+.grid-container{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:768px){
+
+.page-wrapper{
+padding:15px;
+}
+
+.page-wrapper h1{
+font-size:28px;
+}
+
+.grid-container{
+grid-template-columns:1fr;
+}
+
+.hero-search{
+max-width:100%;
+}
+
+.item-card img{
+height:180px;
+}
+
+}
